@@ -2,7 +2,7 @@
 
 Trabajo práctico de **Desarrollo de Aplicaciones 1** (UADE, 2026).
 
-**Video de presentación (6:52):** https://youtu.be/M5XdcESlPTg
+**Video de presentación:** https://youtu.be/59OVVC1gqGU
 
 ## Equipo
 
